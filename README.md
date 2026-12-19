@@ -39,18 +39,7 @@ Users can upload PDF lecture files and ask questions about their content. The as
 6. Generate an answer using the retrieved context.
 7. Display the answer with its source information.
 
-## 📸 Screenshots
 
-### 1. Main Interface
-![Main Interface](Screenshot (29))
-
-### 2. AI Generated Answer
-![AI Response]( Screenshot (30))
-)
-
-### 3. AI Agents Selection
-![AI Agents]( Screenshot (31))
-)
 
 ## 🚀 Installation & Usage
 
